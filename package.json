@@ -41,7 +41,7 @@
     "#lib/*": "./src/lib/*"
   },
   "dependencies": {
-    "@floating-ui/dom": "1.8.0",
+    "@floating-ui/dom": "1.8.1",
     "highlight.js": "11.13.0"
   }
 }
